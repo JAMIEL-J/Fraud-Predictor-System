@@ -1,0 +1,97 @@
+{
+  "model_name": "LightGBM",
+  "features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "balance_diff_orig",
+    "balance_diff_dest",
+    "is_orig_balance_zero",
+    "amount_to_balance_ratio",
+    "is_high_risk_type",
+    "type_CASH_OUT",
+    "type_PAYMENT",
+    "type_TRANSFER",
+    "type_DEBIT"
+  ],
+  "metrics": {
+    "accuracy": 0.99983025860416,
+    "precision": 0.8854054054054054,
+    "recall": 0.997563946406821,
+    "f1_score": 0.9381443298969072,
+    "roc_auc": 0.9992989906837906,
+    "train_time": 1.5708997249603271
+  },
+  "confusion_matrix": {
+    "tn": 635335,
+    "fp": 106,
+    "fn": 2,
+    "tp": 819
+  },
+  "feature_importance": [
+    {
+      "feature": "amount",
+      "importance": 618
+    },
+    {
+      "feature": "oldbalanceDest",
+      "importance": 614
+    },
+    {
+      "feature": "amount_to_balance_ratio",
+      "importance": 445
+    },
+    {
+      "feature": "newbalanceDest",
+      "importance": 362
+    },
+    {
+      "feature": "balance_diff_dest",
+      "importance": 339
+    },
+    {
+      "feature": "balance_diff_orig",
+      "importance": 229
+    },
+    {
+      "feature": "newbalanceOrig",
+      "importance": 123
+    },
+    {
+      "feature": "oldbalanceOrg",
+      "importance": 120
+    },
+    {
+      "feature": "is_high_risk_type",
+      "importance": 83
+    },
+    {
+      "feature": "type_CASH_OUT",
+      "importance": 29
+    },
+    {
+      "feature": "type_TRANSFER",
+      "importance": 25
+    },
+    {
+      "feature": "is_orig_balance_zero",
+      "importance": 13
+    },
+    {
+      "feature": "type_PAYMENT",
+      "importance": 0
+    },
+    {
+      "feature": "type_DEBIT",
+      "importance": 0
+    }
+  ],
+  "model_size_mb": 0.33,
+  "training_config": {
+    "sample_non_fraud": 100000,
+    "test_size": 0.1,
+    "random_state": 42
+  }
+}

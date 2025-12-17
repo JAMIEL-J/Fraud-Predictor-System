@@ -8,7 +8,7 @@
 A robust, real-time machine learning application designed to detect fraudulent online payment transactions with high precision. Built with **Streamlit** for the frontend and powered by advanced ensemble models like **LightGBM** and **XGBoost**.
 
 <p align="center">
-  <a href="YOUR_STREAMLIT_CLOUD_LINK_HERE">
+  <a href="https://transaction-fraud-predictor.streamlit.app/">
     <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open in Streamlit" />
   </a>
 </p>
